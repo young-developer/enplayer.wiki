@@ -1,3 +1,3 @@
-##Welcome to the EN Player!
+##Welcome to the EN Player wiki!
 
 How to ...
